@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "comic Sans MS" , Cursive;
+    text-align: center;
+    color: #222;
+
+    background-color: #faf7ed;
+    background-image: repeating-lenear-gradient(
+        trasparent,
+        transparent 31px,
+        #c5d4e5 32px
+    );
+}
+
+#menu {
+    padding-top: 80px;
+
+}
+ 
+h1 {
+    font-size:clamp(45px,8vm, 90px);
+    transform: rotate(-4deg);
+    text-shadow: 4px 4px 0px  #c5a31a;
+    margin-bottom: 10px;
+}
+
+#menu p {
+    font-size: 20px;
+}
+
+button {
+    display: block;
+    margin: 25px auto;
+    width: 220px;
+    padding: 14px;
+
+    font-family: inherit;
+    font-size: 24px;
+    font-weight: bold;
+
+    background: white;
+    border: 3px solid #222;
+    border-radius: 8% 4% 12% 6%;
+    box-shadow: 5px 5px #222;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #ffda44;
+    transform: rotate(-3deg) scale(1.08);
+}
+
+button:active {
+    transform: translate(5px, 5px);
+    box-shadow: none;
+}
+
+#warning {
+    color: #c0392b;
+    transform: rotate(2deg);
+    margin-top: 50px;
+}
+
+#playBtn {
+    rotate: -2deg;
+}
+
+#levelsBtn {
+    rotate: 2deg;
+}
+
+#settingsBtn {
+    rotate: -1deg;
+}

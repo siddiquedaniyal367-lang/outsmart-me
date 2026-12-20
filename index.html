@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Outsmart Me!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="menu">
+    <h1>OUTSMART ME!</h1>
+    <p>Everyone has a weakness. Find it.</p>
+
+    <button id="playBtn">PLAY</button>
+    <button id="levelsBtn">LEVELS</button>
+    <button id="settingsBtn">SETTINGS</button>
+
+    <p id="warning">
+        Warning: Common sense may not help.
+    </p>
+</div>
+
+<div id="game" hidden>
+    <h2 id="levelTitle">Level 1</h2>
+    <p id="dialogue"></p>
+
+    <canvas id="arena" width="900" height="500"></canvas>
+
+<button id="hintBtn">HINT</button>
+<button id="restartBtn">RESTART</button>
+<button id="homeBtn">HOME</button>
+
+</div>
+<script src="levels.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
