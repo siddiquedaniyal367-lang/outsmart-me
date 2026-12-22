@@ -6,8 +6,8 @@ body {
     color: #222;
 
     background-color: #faf7ed;
-    background-image: repeating-lenear-gradient(
-        trasparent,
+    background-image:repeating-linear-gradient(
+        transparent,
         transparent 31px,
         #c5d4e5 32px
     );
@@ -19,7 +19,7 @@ body {
 }
  
 h1 {
-    font-size:clamp(45px,8vm, 90px);
+    font-size:clamp(45px,8vw, 90px);
     transform: rotate(-4deg);
     text-shadow: 4px 4px 0px  #c5a31a;
     margin-bottom: 10px;
@@ -75,3 +75,162 @@ button:active {
 #settingsBtn {
     rotate: -1deg;
 }
+/* ===== OUTSMART ME MASCOT ==== */
+#mascot {
+    position: relative;
+    width: 110px;
+    height: 135px;
+    margin: 25px auto 15px;
+    animation: mascotIdle 2s ease-in-out infinity;
+
+}
+
+.mascot-head {
+    position: absolute;
+    width:62px ;
+    height: 55px;
+    left:24px;
+    top:0;
+
+    border: 3px solid #222;
+    border-radius: 48% 52% 45% 50%;
+    background:#fffdf5;
+    transform: rotate(-5deg);
+}
+.eye {
+    position: absolute;
+    width: 10px;
+    height: 12px;
+    background: white;
+    border: 2px solid #222;
+    border-radius: 50%;
+    top: 17px;
+    overflow: hidden;
+}
+.eye:first-child {
+    left: 13px;
+}
+.eye:nth-child(2) {
+    right: 13px;
+}
+
+.eye span {
+    position: absolute;
+    width: 5px;
+    height: 6px;
+    background: #222;
+    border-radius: 50%;
+    top: 3px;
+    left:2 px;
+}
+.mouth {
+    position: absolute;
+    width: 17px;
+    height: 8px;
+    left: 21px;
+    bottom: 9px;
+    border-bottom: 3px solid #222;
+    border-radius: 50%;
+}
+.mascot-body {
+    position: absolute;
+    height: 43px;
+    width: 3px;
+    background: #222;
+    top: 57px;
+    left: 54px;
+    transform: rotate(3deg);
+}
+
+.mascot-arm {
+    position: absolute;
+    height: 3px;
+    width: 35px;
+    background: #222;
+    top: 69px;
+}
+
+.mascot-arm.left {
+    left: 20px;
+    transform: rotate(35deg);
+}
+
+.mascot-arm.right {
+    right: 20px;
+    transform: rotate(-35deg);
+}
+
+.mascot-leg {
+    position: absolute;
+    height: 3px;
+    width: 37px;
+    background: #222;
+    top: 105px;
+}
+
+.mascot-leg.left {
+    left: 22px;
+    transform: rotate(-55deg);
+}
+
+.mascot-leg.right {
+    right: 17px;
+    transform: rotate(55deg);
+}
+
+@keyframes mascotIdle {
+    0%, 100% {
+        transform: translateY(0) rotate(-2deg);
+    }
+
+    50% {
+        transform: translateY(-5px) rotate(2deg);
+    }}
+    
+   
+/* ===== MASCOT PERSONALITY ===== */
+
+.mascot-head {
+    transition: transform 0.25s ease;
+}
+
+.mouth {
+    transition: all 0.2s ease;
+}
+
+/* Nervous */
+#mascot.nervous .mascot-head {
+    transform: rotate(8deg);
+}
+
+#mascot.nervous .mouth {
+    width: 9px;
+    height: 9px;
+    left: 25px;
+    border: 2px solid #222;
+    border-radius: 50%;
+}
+
+/* Confused */
+#mascot.confused .mascot-head {
+    transform: rotate(-12deg);
+}
+
+#mascot.confused .mouth {
+    width: 12px;
+    transform: rotate(-15deg);
+}
+
+/* Annoyed */
+#mascot.annoyed .mascot-head {
+    transform: rotate(12deg);
+}
+
+#mascot.annoyed .mouth {
+    border-bottom: none;
+    border-top: 3px solid #222;
+    border-radius: 50%;
+}
+
+
+    
